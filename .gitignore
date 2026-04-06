@@ -1,0 +1,36 @@
+# ROS2 build artifacts
+**/ws_livox/build/
+**/ws_livox/install/
+**/ws_livox/log/
+
+# LivoxViewer2 — large prebuilt binary, download separately
+**/LivoxViewer2*/
+
+# IDE
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.so.*
+*.dSYM/
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+Makefile
+
+# Benchmark output (generated at runtime)
+/tmp/livox_benchmark/
+
+# OS
+.DS_Store
+Thumbs.db

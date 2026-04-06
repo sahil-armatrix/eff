@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>livox_benchmark</name>
+  <version>0.1.0</version>
+  <description>Benchmarking tools for Livox LiDAR sensors in confined spaces</description>
+  <maintainer email="sahil@todo.com">sahil</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>livox_ros_driver2</depend>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

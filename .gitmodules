@@ -1,0 +1,6 @@
+[submodule "livox/Livox-SDK2"]
+	path = livox/Livox-SDK2
+	url = https://github.com/Livox-SDK/Livox-SDK2.git
+[submodule "livox/ws_livox/src/livox_ros_driver2"]
+	path = livox/ws_livox/src/livox_ros_driver2
+	url = https://github.com/sahil-armatrix/livox_ros_driver2.git

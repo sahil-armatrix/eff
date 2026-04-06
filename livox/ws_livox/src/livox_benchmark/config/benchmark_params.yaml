@@ -1,0 +1,49 @@
+# Livox LiDAR Benchmark Configuration
+# =====================================
+# Adjust these parameters for your test setup.
+
+# Common parameters
+common:
+  output_dir: '/tmp/livox_benchmark'
+  pointcloud_topic: '/livox/lidar'
+  imu_topic: '/livox/imu'
+  frame_id: 'livox_frame'
+
+  # Which axis is the wall perpendicular to?
+  #   'x' = wall is in front of the LiDAR (most common)
+  #   'y' = wall is to the side
+  #   'z' = wall is above/below (floor/ceiling)
+  wall_axis: 'x'
+
+  # Lateral and vertical filter (meters) to exclude stray points
+  y_range: [-2.0, 2.0]
+  z_range: [-2.0, 2.0]
+
+# Range accuracy & precision test
+range_benchmark:
+  target_distance: 1.0        # meters — known distance to wall
+  duration: 30.0              # seconds to collect data
+  wall_tolerance: 0.3         # meters — acceptance band around target
+
+# Point density & coverage test
+density_benchmark:
+  duration: 30.0
+  wall_distance: 1.0          # approximate wall distance for coverage grid
+  wall_tolerance: 0.3
+
+# Thermal drift test (run immediately after power-on)
+thermal_benchmark:
+  target_distance: 1.0
+  duration: 900.0             # 15 minutes — full warmup cycle
+  sample_interval: 5.0        # seconds between measurement samples
+  wall_tolerance: 0.3
+
+# System performance test
+system_benchmark:
+  duration: 60.0
+  sample_interval: 2.0        # seconds between CPU/RAM samples
+  driver_process_name: 'livox_ros_driver'
+
+# Plane flatness test
+plane_benchmark:
+  duration: 30.0
